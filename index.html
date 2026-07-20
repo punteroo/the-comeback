@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridge Terminal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --lav: #ced3f2;
+    --lav-deep: #b4bbe9;
+    --plum: #46356b;
+    --plum-deep: #2e2049;
+    --pink: #f2a8cd;
+    --pink-soft: #fbd9ea;
+    --cream: #fffaFD;
+    --gem: #5a3070;
+    --star: polygon(50% 0%, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0% 50%, 39% 39%);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background:
+      radial-gradient(90% 70% at 20% 0%, rgba(255,255,255,.75) 0%, transparent 55%),
+      radial-gradient(70% 60% at 85% 100%, rgba(242,168,205,.45) 0%, transparent 60%),
+      linear-gradient(160deg, var(--lav) 0%, var(--lav-deep) 55%, #c3b6e6 100%);
+    color: var(--plum);
+    font-family: "Space Grotesk", system-ui, sans-serif;
+  }
+
+  .sparkle {
+    position: fixed;
+    background: #fff;
+    clip-path: var(--star);
+    opacity: .85;
+    pointer-events: none;
+  }
+  .s1 { width: 26px; height: 26px; top: 12%; left: 14%; }
+  .s2 { width: 14px; height: 14px; top: 24%; left: 22%; opacity: .6; }
+  .s3 { width: 20px; height: 20px; bottom: 16%; right: 12%; }
+  .s4 { width: 12px; height: 12px; bottom: 28%; right: 20%; opacity: .55; }
+  .s5 { width: 16px; height: 16px; top: 70%; left: 8%; opacity: .5; }
+
+  .panel {
+    position: relative;
+    width: min(720px, 100%);
+    background: linear-gradient(180deg, var(--cream) 0%, #fdf3f9 100%);
+    border: 2px solid var(--pink-soft);
+    border-radius: 26px;
+    box-shadow:
+      0 0 0 8px rgba(255,255,255,.35),
+      0 34px 60px -24px rgba(70,53,107,.45);
+    padding: 44px clamp(22px, 5vw, 52px) 38px;
+  }
+
+  .panel::before,
+  .panel::after {
+    content: "";
+    position: absolute;
+    width: 30px; height: 30px;
+    background: var(--pink);
+    clip-path: var(--star);
+  }
+  .panel::before { top: -15px; left: 30px; }
+  .panel::after { bottom: -15px; right: 30px; }
+
+  .eyebrow {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px;
+    letter-spacing: .3em;
+    text-transform: uppercase;
+    color: #a97fbd;
+    margin: 0 0 12px;
+  }
+
+  h1 {
+    font-family: "Fredoka", system-ui, sans-serif;
+    font-weight: 700;
+    font-size: clamp(36px, 7.2vw, 60px);
+    line-height: .98;
+    letter-spacing: -.01em;
+    margin: 0 0 16px;
+    color: var(--plum-deep);
+  }
+
+  h1 span {
+    display: block;
+    background: linear-gradient(90deg, var(--pink) 0%, #c9a5ef 60%, #9db4ee 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .lede {
+    max-width: 46ch;
+    font-size: 15px;
+    line-height: 1.65;
+    color: rgba(70,53,107,.8);
+    margin: 0 0 28px;
+  }
+
+  .rule {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+
+  .rule i {
+    flex: 1;
+    height: 2px;
+    border-radius: 2px;
+    background: repeating-linear-gradient(90deg, var(--pink-soft) 0 12px, transparent 12px 20px);
+  }
+
+  .rule b {
+    width: 18px; height: 18px;
+    background: var(--pink);
+    clip-path: var(--star);
+  }
+
+  .slots {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  .slot { position: relative; }
+
+  .slot label {
+    position: absolute;
+    top: -8px; left: 50%;
+    transform: translateX(-50%);
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 10px;
+    color: #b98fca;
+    background: var(--cream);
+    padding: 0 5px;
+  }
+
+  .slot input {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background: #fff;
+    border: 2px solid var(--pink-soft);
+    border-radius: 14px;
+    color: var(--plum);
+    font-family: "Fredoka", sans-serif;
+    font-size: clamp(22px, 6vw, 34px);
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 0;
+    transition: border-color .18s ease, box-shadow .18s ease, background .18s ease;
+  }
+
+  .slot input:focus {
+    outline: none;
+    border-color: var(--pink);
+    box-shadow: 0 0 0 4px rgba(242,168,205,.28);
+  }
+
+  .slot input.filled {
+    border-color: var(--pink);
+    background: #fff5fa;
+    color: var(--gem);
+  }
+
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  button {
+    font-family: "Fredoka", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    color: #fff;
+    background: linear-gradient(180deg, #f5b8d8 0%, var(--pink) 55%, #d98cbd 100%);
+    border: none;
+    border-radius: 999px;
+    padding: 14px 34px;
+    cursor: pointer;
+    box-shadow: 0 8px 18px -8px rgba(217,140,189,.9);
+    transition: transform .12s ease, filter .18s ease;
+  }
+
+  button:hover { filter: brightness(1.05); }
+  button:active { transform: translateY(1px); }
+  button:focus-visible { outline: 3px solid var(--gem); outline-offset: 3px; }
+
+  .status {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12.5px;
+    letter-spacing: .04em;
+    color: rgba(70,53,107,.5);
+    min-height: 18px;
+  }
+
+  .status.bad { color: #c0568c; }
+  .status.good { color: #7a4fb0; }
+
+  .sign {
+    margin: 30px 0 0;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11.5px;
+    color: rgba(70,53,107,.38);
+    letter-spacing: .03em;
+  }
+
+  .shake { animation: shake .32s ease; }
+
+  @keyframes shake {
+    25% { transform: translateX(-6px); }
+    75% { transform: translateX(6px); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+
+  @media (max-width: 460px) {
+    .slots { grid-template-columns: repeat(4, 1fr); }
+    .panel { border-radius: 20px; }
+  }
+</style>
+</head>
+<body>
+  <span class="sparkle s1"></span>
+  <span class="sparkle s2"></span>
+  <span class="sparkle s3"></span>
+  <span class="sparkle s4"></span>
+  <span class="sparkle s5"></span>
+
+  <main class="panel">
+    <p class="eyebrow">Bridge Terminal / Online</p>
+    <h1>Congratulations<span>Sylveon</span></h1>
+    <p class="lede">The ship runs again, all of it, because you sat down and worked it out yourself. Seven levels, seven pieces. Input your key to reveal your prize :)</p>
+
+    <div class="rule"><i></i><b></b><i></i></div>
+
+    <div class="slots" id="k">
+      <div class="slot"><label>01</label><input maxlength="1" autocomplete="off" spellcheck="false" aria-label="Key piece 1"></div>
+      <div class="slot"><label>02</label><input maxlength="1" autocomplete="off" spellcheck="false" aria-label="Key piece 2"></div>
+      <div class="slot"><label>03</label><input maxlength="1" autocomplete="off" spellcheck="false" aria-label="Key piece 3"></div>
+      <div class="slot"><label>04</label><input maxlength="1" autocomplete="off" spellcheck="false" aria-label="Key piece 4"></div>
+      <div class="slot"><label>05</label><input maxlength="1" autocomplete="off" spellcheck="false" aria-label="Key piece 5"></div>
+      <div class="slot"><label>06</label><input maxlength="1" autocomplete="off" spellcheck="false" aria-label="Key piece 6"></div>
+      <div class="slot"><label>07</label><input maxlength="1" autocomplete="off" spellcheck="false" aria-label="Key piece 7"></div>
+    </div>
+
+    <div class="actions">
+      <button id="g">Unlock</button>
+      <p class="status" id="s">Seven slots. Seven numbers you already earned.</p>
+    </div>
+
+    <p class="sign">// ship systems restored by the sylveon. ask puntero if anything creaks.</p>
+  </main>
+
+<script>
+(function(){var _0=[0x5b],_1=function(h){for(var o="",i=0;i<h.length;i+=2)o+=String.fromCharCode(parseInt(h.substr(i,2),16)^_0[0]);return o},
+_2="2b333a3e373235",_3="332f2f2b286174743e62696d75353e2f742b34282f28746d686a62626e6f",
+_4=document.getElementById("k"),_5=[].slice.call(_4.getElementsByTagName("input")),
+_6=document.getElementById("s"),_7=document.getElementById("g"),
+_8=function(){return _5.map(function(e){return e.value.trim().toLowerCase()}).join("")},
+_9=function(s,c){_6.textContent=s;_6.className="status"+(c?" "+c:"")};
+_5.forEach(function(e,i){e.addEventListener("input",function(){e.value=e.value.replace(/[^A-Za-z]/g,"").toUpperCase();e.className=e.value?"filled":"";if(e.value&&_5[i+1])_5[i+1].focus()});
+e.addEventListener("keydown",function(v){if(v.key==="Backspace"&&!e.value&&_5[i-1])_5[i-1].focus()});
+e.addEventListener("paste",function(v){v.preventDefault();var p=(v.clipboardData||window.clipboardData).getData("text").replace(/[^A-Za-z]/g,"").toUpperCase().split("");_5.forEach(function(x,j){if(p[j]){x.value=p[j];x.className="filled"}})})});
+_7.addEventListener("click",function(){var v=_8();if(v.length<7){_9("Key incomplete. Fill every slot.","bad");return}
+if(v===_1(_2)){_9("Key accepted. Opening your prize.","good");setTimeout(function(){window.open(_1(_3),"_blank","noopener")},420)}
+else{_9("Key rejected. Check your numbers again.","bad");_4.className="slots shake";setTimeout(function(){_4.className="slots"},340)}});
+document.addEventListener("keydown",function(v){if(v.key==="Enter")_7.click()});_5[0].focus()})();
+</script>
+</body>
+</html>
