@@ -1,5 +1,7 @@
 # The Comeback
 
+<img src="static/phae_love.png" width="120" alt="The Sylveon, holding a heart">
+
 This is a document directed to a person who really can do more than what they give themselves credit for, and still can't see it (but I do :3).
 
 Seven levels of Python, one ship that needs fixing, and a puzzle that only assembles itself if you actually do the work.
@@ -84,7 +86,7 @@ Run it:
 python check.py
 ```
 
-If you see a version starting with `3.10`, `3.11`, `3.12` or higher and the message below it, you are good. If the terminal yells at you, do not panic, yelling terminals are a normal Tuesday. Ask puntero.
+If you see a version starting with `3.10`, `3.11`, `3.12` or higher and the message below it, you are good. If the terminal yells at you, do not panic <img src="static/phae_dizzy.png" width="22" alt="dizzy">, yelling terminals are a normal Tuesday. Ask puntero.
 
 ## How the puzzle works
 
@@ -106,9 +108,9 @@ Rules of the house:
 
 - Google is allowed. Docs are allowed. Reading is a skill, not cheating.
 - Asking an AI to write the whole thing for you is not allowed. You are here for you, not for the file.
-- If you get stuck for more than a while and it stops being fun, **ask puntero**. That is what I am for :3
+- If you get stuck for more than a while and it stops being fun, **ask puntero**. That is what I am for :3 <img src="static/phae_love.png" width="22" alt="heart">
 
-## The Story
+## The Story <img src="static/phae_surprised.png" width="28" alt="">
 
 You wake up to the sound of an engine that should not be making that sound.
 
@@ -116,7 +118,7 @@ You are on a boat. A big one. You do not remember boarding it and honestly that 
 
 He spits out the wrench.
 
-"yooo you're finally up. sup. name's nebula, chief engineer, best in the fleet, no cap." He points the wrench at you. "listen gang i can rebuild this whole boat with my eyes closed but the previous crew left every single system running on **python** and i do not know a single thing about python. like zero. bruh."
+<img src="static/nebula_fabulous.png" width="42" alt="Nebula, extremely pleased with himself"> "yooo you're finally up. sup. name's nebula, chief engineer, best in the fleet, no cap." He points the wrench at you. "listen gang i can rebuild this whole boat with my eyes closed but the previous crew left every single system running on **python** and i do not know a single thing about python. like zero. bruh." <img src="static/nebula_plead.png" width="22" alt="unimpressed">
 
 He wipes his hands on a rag and grins.
 
@@ -126,11 +128,11 @@ You do not get to answer. He already walked off.
 
 ---
 
-## Level 1 - The Fuel That Wasn't There
+## Level 1 - The Fuel That Wasn't There <img src="static/nebula_sigh.png" width="28" alt="">
 
 Nebula slides down the ladder into the engine room.
 
-"okay first thing first. the tank gauge is busted so we been guessing. i need actual numbers before we hit open water or we're gonna be paddling this chad of a boat by hand."
+<img src="static/nebula_sigh.png" width="42" alt="Nebula, tired"> "okay first thing first. the tank gauge is busted so we been guessing. i need actual numbers before we hit open water or we're gonna be paddling this chad of a boat by hand."
 
 Here is what he knows: the tank holds **260** liters. The trip so far burned **180**. The two pumps can each be online or not, and the engine only counts as ready when there is more than **50** liters left **and** at least one pump is online.
 
@@ -163,11 +165,11 @@ The amount of fuel left is your first number. Write it down.
 
 ---
 
-## Level 2 - Sorbet and the Cargo Hold
+## Level 2 - Sorbet and the Cargo Hold <img src="static/sorbet_default.png" width="28" alt="">
 
 You find the cargo hold occupied by a green Sylveon doing something that is legally a dance move, on top of a crate, with headphones on.
 
-"OH. hey. i'm sorbet." He hops down without missing the beat. "nebula said someone new was fixing stuff. bro this hold is a disaster, the manifest is just vibes at this point."
+<img src="static/sorbet_default.png" width="42" alt="Sorbet, wearing a sticky note"> "OH. hey. i'm sorbet." He hops down without missing the beat. "nebula said someone new was fixing stuff. bro this hold is a disaster, the manifest is just vibes at this point."
 
 The crates sit in a 3x3 grid. Each cell has a number of boxes in it.
 
@@ -203,13 +205,13 @@ The total number of boxes in the hold is your second number.
 
 ---
 
-## Level 3 - Deli and the Sacred Grill
+## Level 3 - Deli and the Sacred Grill <img src="static/deli_plead.png" width="28" alt="">
 
 There is smoke coming from the stern. Not the bad kind.
 
 A shiny Sylveon in a black hoodie is standing over a grill, staring at it like it personally insulted his family.
 
-"che, boludo, finally. i'm deli." He does not look up. "the grill controller is cooked, and not in the good way. i need the coals right or the asado is ruined, and if the asado is ruined then what are we even doing out here, eh?"
+<img src="static/deli_plead.png" width="42" alt="Deli, big pleading eyes"> "che, boludo, finally. i'm deli." He does not look up. "the grill controller is cooked, and not in the good way. i need the coals right or the asado is ruined, and if the asado is ruined then what are we even doing out here, eh?"
 
 The grill starts at **20** degrees of heat. Each handful of coals adds heat. Deli needs it to land exactly on the perfect asado number, and he insists the pile of coals itself has to actually change, not a copy of it.
 
@@ -238,15 +240,15 @@ def add_coals(coals, amount):
 
 **Your reward**
 
-The final grill temperature is your third number. Deli nods. That is high praise.
+The final grill temperature is your third number. Deli nods <img src="static/deli_heart.png" width="22" alt="approval">. That is high praise.
 
 ---
 
-## Level 4 - Polveon Wants a Report
+## Level 4 - Polveon Wants a Report <img src="static/polveon_sigh.png" width="28" alt="">
 
 The door to the office cabin opens before you knock.
 
-"Good afternoon. Polveon. I handle the finances of this vessel, which is to say I handle the consequences of everyone else's decisions." He gestures to a chair. "I require a written expense report. Written. As in, a file that exists on the disk. Verbal accounting is how ships sink."
+<img src="static/polveon_sigh.png" width="42" alt="Polveon, exasperated"> "Good afternoon. Polveon. I handle the finances of this vessel, which is to say I handle the consequences of everyone else's decisions." He gestures to a chair. "I require a written expense report. Written. As in, a file that exists on the disk. Verbal accounting is how ships sink."
 
 The voyage budget was **1000**. Here is what got spent:
 
@@ -276,13 +278,13 @@ You will want `os.makedirs` and the `with open(...) as f:` pattern. Look them up
 
 **Your reward**
 
-The remaining budget is your fourth number. Polveon adjusts his glasses. He does not smile, but he does write something approving down.
+The remaining budget is your fourth number. Polveon adjusts his glasses. He does not smile, but he does write something approving down <img src="static/polveon_cry.png" width="22" alt="quietly moved">.
 
 ---
 
-## Level 5 - Sorbet's Music Folder
+## Level 5 - Sorbet's Music Folder <img src="static/sorbet_dizzy.png" width="28" alt="">
 
-"hey hey hey, since you're the file wizard now." Sorbet appears upside down from a hammock. "my track folder is COOKED. everything's named like `track1.mp3`, `track2.mp3`, i can't find anything, gang. can you sort it??"
+<img src="static/sorbet_dizzy.png" width="42" alt="Sorbet, upside down and dizzy"> "hey hey hey, since you're the file wizard now." Sorbet appears upside down from a hammock. "my track folder is COOKED. everything's named like `track1.mp3`, `track2.mp3`, i can't find anything, gang. can you sort it??"
 
 He has **19** tracks. They need to go into **4** folders, one per genre.
 
@@ -305,15 +307,15 @@ Write `level5.py` that:
 
 **Your reward**
 
-Multiply the number of tracks by the number of folders you sorted them into. That is your fifth number.
+Multiply the number of tracks by the number of folders you sorted them into. That is your fifth number. Sorbet is already dancing to it <img src="static/sorbet_happy.png" width="22" alt="delighted">.
 
 ---
 
-## Level 6 - The Parts Inventory
+## Level 6 - The Parts Inventory <img src="static/nebula_plead.png" width="28" alt="">
 
 Nebula finds you on the deck, covered in more grease than before, somehow happier about it.
 
-"okay real talk, this is the big one." He drops a clipboard on the crate next to you. "i need to know what we're actually replacing before we hit port, because if i order the wrong thing again polveon is gonna have my ribbons. anything with 9 or more units busted is a replace, anything under that i can patch myself, no cap."
+<img src="static/nebula_plead.png" width="42" alt="Nebula, deadpan"> "okay real talk, this is the big one." He drops a clipboard on the crate next to you. "i need to know what we're actually replacing before we hit port, because if i order the wrong thing again polveon is gonna have my ribbons. anything with 9 or more units busted is a replace, anything under that i can patch myself, no cap."
 
 Here is the clipboard:
 
@@ -349,11 +351,11 @@ That total of broken units is your sixth number.
 
 ---
 
-## Level 7 - The Bridge
+## Level 7 - The Bridge <img src="static/nebula_fabulous.png" width="28" alt="">
 
 The last thing on the ship that does not work is the bridge terminal. Nebula is already there, arms crossed, looking at a dead screen.
 
-"this is it gang. the crew dashboard. it's just one html page and it lives on the ship's local server, but the server is gone. no server, no page." He looks at you. "you got this far. serve it."
+<img src="static/nebula_fabulous.png" width="42" alt="Nebula, proud"> "this is it gang. the crew dashboard. it's just one html page and it lives on the ship's local server, but the server is gone. no server, no page." He looks at you. "you got this far. serve it."
 
 There is a file in this repository called `index.html`, sitting next to this README. That is the page.
 
@@ -384,7 +386,7 @@ The last two digits of the port number are your seventh and final number.
 
 ---
 
-## The Final Door
+## The Final Door <img src="static/phae_love.png" width="28" alt="">
 
 If the page is up, it is asking you for something.
 
@@ -392,8 +394,10 @@ Seven numbers. Turn each one into hex, turn each hex into its character, and you
 
 Nebula leans on the doorframe of the bridge, absolutely filthy, absolutely thrilled.
 
-"told you you could do it, sylveon. you never actually forgot any of this. you just needed a boat."
+<img src="static/nebula_fabulous.png" width="42" alt="Nebula, thrilled"> "told you you could do it, sylveon. you never actually forgot any of this. you just needed a boat."
 
-## Stuck?
+## Stuck? <img src="static/phae_plead.png" width="28" alt="">
 
 Ask puntero. Any hour, any level, any question, including "what even is a variable again". There is no version of this where asking is losing :3
+
+<img src="static/phae_love.png" width="90" alt="The Sylveon, holding a heart">

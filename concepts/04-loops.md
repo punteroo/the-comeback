@@ -1,6 +1,6 @@
 # Loops
 
-> "why would you write it nineteen times when the computer likes doing it more than you do" - Sorbet
+> <img src="../static/sorbet_happy.png" width="42" alt="Sorbet"> "why would you write it nineteen times when the computer likes doing it more than you do" - Sorbet
 
 Back to [The Comeback](../README.md)
 
@@ -59,7 +59,7 @@ for i in range(5):
     print(i)
 ```
 
-Prints 0, 1, 2, 3, 4. Five numbers, starting at zero, **stopping before** the number you gave it. That is the single most confusing thing about `range` and it only confuses you once.
+Prints 0, 1, 2, 3, 4. Five numbers, starting at zero, **stopping before** the number you gave it. That is the single most confusing thing about `range` <img src="../static/phae_dizzy.png" width="22" alt="dizzy"> and it only confuses you once.
 
 Three ways to call it:
 
@@ -86,7 +86,7 @@ for crate in crates:
 print(total)
 ```
 
-`total += crate` is short for `total = total + crate`. If you put `total = 0` inside the loop by accident, it resets on every pass and your answer is always the last item. Classic.
+`total += crate` is short for `total = total + crate`. If you put `total = 0` inside the loop by accident, it resets on every pass and your answer is always the last item. Classic <img src="../static/phae_surprised.png" width="22" alt="surprised">.
 
 ### 2. Count only the ones that match
 
@@ -148,7 +148,7 @@ for row in hold:
     print(row_total)         # 19, then 27
 ```
 
-And if you want the grand total instead, that accumulator goes outside both loops. Where you put the `= 0` line is the whole difference. That is not a detail, that is the lesson.
+And if you want the grand total instead, that accumulator goes outside both loops. Where you put the `= 0` line is the whole difference. That is not a detail, that is the lesson <img src="../static/sorbet_happy.png" width="22" alt="Sorbet approves">.
 
 ## enumerate, when you need the position too
 
@@ -217,6 +217,6 @@ You can, and it will misbehave in ways that take an hour to debug. Build a new l
 3. Take a grid and print a total per row, then move one line and make it print the grand total instead.
 4. Loop over your own name and print each letter.
 
-## Stuck?
+## Stuck? <img src="../static/phae_plead.png" width="28" alt="">
 
 Ask puntero :3

@@ -1,6 +1,6 @@
 # Numbers, Hex and Characters
 
-> "everything in this boat is a number if you squint hard enough" - Nebula
+> <img src="../static/nebula_sigh.png" width="42" alt="Nebula"> "everything in this boat is a number if you squint hard enough" - Nebula
 
 Back to [The Comeback](../README.md)
 
@@ -34,7 +34,7 @@ Every character your keyboard makes is stored as a number. The old and still ver
 
 Capital letters live in one small stretch of numbers. Lowercase letters live a bit further up. Digits and punctuation are scattered around the low end.
 
-Python has two built in functions for crossing that bridge, one in each direction. Both names are three letters long, both are short for what they do, and one of them is hiding inside the word "character". Go find them. Once you have them, the whole puzzle is one line of code.
+Python has two built in functions for crossing that bridge, one in each direction. Both names are three letters long, both are short for what they do, and one of them is hiding inside the word "character". Go find them <img src="../static/phae_love.png" width="22" alt="heart">. Once you have them, the whole puzzle is one line of code.
 
 ## Try this
 
@@ -42,6 +42,6 @@ Python has two built in functions for crossing that bridge, one in each directio
 2. Take a hex string and turn it back into a number with `int(value, 16)`.
 3. Find those two three letter functions and turn a letter into its number, then that number back into the letter.
 
-## Stuck?
+## Stuck? <img src="../static/phae_plead.png" width="28" alt="">
 
 Ask puntero :3

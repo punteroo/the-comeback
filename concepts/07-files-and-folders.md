@@ -1,6 +1,6 @@
 # Files and Folders
 
-> "verbal accounting is how ships sink. Write it down. On the disk." - Polveon
+> <img src="../static/polveon_cry.png" width="42" alt="Polveon"> "verbal accounting is how ships sink. Write it down. On the disk." - Polveon
 
 Back to [The Comeback](../README.md)
 
@@ -36,7 +36,7 @@ The `with` block closes the file for you when it ends, even if something goes wr
 
 The mode is that second argument:
 
-- `"w"` write. **Wipes the file completely** and starts fresh.
+- `"w"` write. **Wipes the file completely** and starts fresh <img src="../static/phae_surprised.png" width="22" alt="surprised">.
 - `"a"` append. Adds to the end of what is already there.
 - `"r"` read. The default.
 
@@ -73,7 +73,7 @@ shutil.move(src, dst)            # move a file into another folder
 os.remove(path)                  # delete a file
 ```
 
-`os.listdir` gives you plain names, not full paths. If you want to do anything with them, join them back onto the folder first. This is the number one reason file scripts mysteriously find nothing.
+`os.listdir` gives you plain names, not full paths. If you want to do anything with them, join them back onto the folder first. This is the number one reason file scripts mysteriously find nothing <img src="../static/phae_dizzy.png" width="22" alt="dizzy">.
 
 ## Try this
 
@@ -81,6 +81,6 @@ os.remove(path)                  # delete a file
 2. Create a folder from code, drop three files in it with a loop, and list them.
 3. Rename one of them and confirm with `os.listdir`.
 
-## Stuck?
+## Stuck? <img src="../static/phae_plead.png" width="28" alt="">
 
 Ask puntero :3

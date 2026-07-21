@@ -1,6 +1,6 @@
 # Lists and Matrices
 
-> "the hold is just boxes inside boxes bro. it's lists all the way down." - Sorbet
+> <img src="../static/sorbet_default.png" width="42" alt="Sorbet"> "the hold is just boxes inside boxes bro. it's lists all the way down." - Sorbet
 
 Back to [The Comeback](../README.md)
 
@@ -25,7 +25,7 @@ crates[-1]    # 6, negative counts from the end
 len(crates)   # 3, how many items there are
 ```
 
-That means the last valid position is always `len(list) - 1`. Ask for one past it and Python throws an `IndexError` at you, which is just it saying "there is nothing there".
+That means the last valid position is always `len(list) - 1`. Ask for one past it and Python throws an `IndexError` at you <img src="../static/phae_dizzy.png" width="22" alt="dizzy">, which is just it saying "there is nothing there".
 
 ## Changing them
 
@@ -65,6 +65,6 @@ Reading `hold[1][2]` as "row one, column two" makes this click fast. Both still 
 2. Build a 2x2 grid and print all four cells one by one.
 3. Print an index that does not exist and read the error.
 
-## Stuck?
+## Stuck? <img src="../static/phae_plead.png" width="28" alt="">
 
 Ask puntero :3

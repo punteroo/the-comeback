@@ -1,6 +1,6 @@
 # Logic and Conditions
 
-> "the engine is either ready or it's not, gang. no vibes-based sailing." - Nebula
+> <img src="../static/nebula_plead.png" width="42" alt="Nebula"> "the engine is either ready or it's not, gang. no vibes-based sailing." - Nebula
 
 Back to [The Comeback](../README.md)
 
@@ -17,7 +17,7 @@ fuel_left == 50     # equal to
 fuel_left != 50     # not equal to
 ```
 
-The classic trap: `=` assigns a value, `==` compares two. One equals sign means "make this so", two means "is this so".
+The classic trap <img src="../static/phae_surprised.png" width="22" alt="surprised">: `=` assigns a value, `==` compares two. One equals sign means "make this so", two means "is this so".
 
 ## and, or, not
 
@@ -56,6 +56,6 @@ The indentation is not decoration. Those four spaces are what tells Python which
 2. Change one of them to `False` and see which lines flip.
 3. Write an `if` that checks two conditions at once, then break it on purpose by using `or` where you meant `and`.
 
-## Stuck?
+## Stuck? <img src="../static/phae_plead.png" width="28" alt="">
 
 Ask puntero :3

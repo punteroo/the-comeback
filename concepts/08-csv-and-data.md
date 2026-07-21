@@ -1,6 +1,6 @@
 # CSV and Structured Data
 
-> "if the inventory isn't in a file it isn't real, no cap" - Nebula
+> <img src="../static/nebula_plead.png" width="42" alt="Nebula"> "if the inventory isn't in a file it isn't real, no cap" - Nebula
 
 Back to [The Comeback](../README.md)
 
@@ -79,7 +79,7 @@ with open("data/parts.csv", newline="") as f:
 
 `csv.reader` hands you one row at a time, each one a **list of strings**. `next(reader)` grabs just the first line so the header does not end up mixed into your data. If you skip that line, "part" and "broken" show up as if they were a real record and your totals go weird.
 
-## The single biggest gotcha
+## The single biggest gotcha <img src="../static/phae_surprised.png" width="28" alt="">
 
 **Everything you read out of a file is a string.** Always. Look:
 
@@ -90,7 +90,7 @@ row[1] + 5            # TypeError
 row[1] + "5"          # '125', which is worse, because it does not crash
 ```
 
-That last one is the dangerous case. It runs, it looks fine, and your report is nonsense.
+That last one is the dangerous case. It runs, it looks fine, and your report is nonsense <img src="../static/nebula_sigh.png" width="22" alt="Nebula, unamused">.
 
 Convert the moment you read:
 
@@ -177,6 +177,6 @@ Not for six rows. It is a great library and it is a whole other mountain to clim
 4. Do the same read with `DictReader` and see which version you prefer.
 5. Delete the `next(reader)` line on purpose and watch what the header does to your loop.
 
-## Stuck?
+## Stuck? <img src="../static/phae_plead.png" width="28" alt="">
 
 Ask puntero :3

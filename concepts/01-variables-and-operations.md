@@ -1,6 +1,6 @@
 # Variables and Operations
 
-> "bro a variable is just a sticky note with a name on it. that's it. that's the whole thing." - Nebula
+> <img src="../static/nebula_fabulous.png" width="42" alt="Nebula"> "bro a variable is just a sticky note with a name on it. that's it. that's the whole thing." - Nebula
 
 Back to [The Comeback](../README.md)
 
@@ -41,7 +41,7 @@ The usual suspects work how you expect:
 | `%` | the remainder of a division |
 | `**` | power |
 
-That `/` detail bites people. `10 / 2` is `5.0`, not `5`. If you want a clean whole number, `10 // 2` gives you `5`.
+That `/` detail bites people <img src="../static/phae_surprised.png" width="22" alt="surprised">. `10 / 2` is `5.0`, not `5`. If you want a clean whole number, `10 // 2` gives you `5`.
 
 ## Mixing text and numbers
 
@@ -57,6 +57,6 @@ print(f"fuel left: {fuel_left} liters")
 2. Print the type of each one of your variables.
 3. Try `print("2" + 2)` and read the error out loud. Errors are just Python telling you what it expected.
 
-## Stuck?
+## Stuck? <img src="../static/phae_plead.png" width="28" alt="">
 
 Ask puntero :3

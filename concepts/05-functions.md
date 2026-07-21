@@ -1,6 +1,6 @@
 # Functions and Parameters
 
-> "che, a function is a recipe. you write it once and then you just call it, boludo." - Deli
+> <img src="../static/deli_heart.png" width="42" alt="Deli"> "che, a function is a recipe. you write it once and then you just call it, boludo." - Deli
 
 Back to [The Comeback](../README.md)
 
@@ -46,7 +46,7 @@ heat_up(temp=20, delta=45)
 
 ## return is not print, and this one matters
 
-This is the number one source of "my code is broken" when nothing is broken.
+This is the number one source of "my code is broken" when nothing is broken <img src="../static/phae_surprised.png" width="22" alt="surprised">.
 
 ```python
 def heat_up_print(temp, delta):
@@ -109,7 +109,7 @@ The reverse is different: a function **can** read variables from outside. It jus
 
 ## The by value / by reference thing
 
-This is the one that trips everybody. Take it slow, it is worth ten minutes.
+This is the one that trips everybody. Take it slow, it is worth ten minutes <img src="../static/deli_plead.png" width="22" alt="Deli, pleading">.
 
 Python always hands the function the same object the caller has. What changes is whether that object **can be modified at all**.
 
@@ -144,7 +144,7 @@ print(pile)                  # [3, 3, 5]
 
 This one is a whiteboard, not a sticky note. Both of you are looking at the same board. Somebody writes on it, everybody sees it.
 
-### The trap inside the trap
+### The trap inside the trap <img src="../static/phae_dizzy.png" width="28" alt="">
 
 Inside `add_coals`, doing this would **not** affect the caller:
 
@@ -212,6 +212,6 @@ One job each. If you cannot name it without saying "and", it is two functions.
 4. Write a function with a default value and call it both ways.
 5. Make a variable inside a function and try to print it from outside. Read the error.
 
-## Stuck?
+## Stuck? <img src="../static/phae_plead.png" width="28" alt="">
 
 Ask puntero :3

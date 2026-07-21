@@ -1,6 +1,6 @@
 # Modules and a Tiny Web Server
 
-> "one page. one port. that's the whole bridge, gang." - Nebula
+> <img src="../static/nebula_fabulous.png" width="42" alt="Nebula"> "one page. one port. that's the whole bridge, gang." - Nebula
 
 Back to [The Comeback](../README.md)
 
@@ -47,9 +47,9 @@ Three moving parts:
 
 1. A **handler**, which decides what to do when a request comes in. `SimpleHTTPRequestHandler` already knows how to serve files from a folder, so you do not write it.
 2. A **server**, which binds to the port and waits.
-3. `serve_forever()`, which is the part that blocks and keeps running. Your terminal will look frozen. It is not, it is working. Stop it with `Ctrl+C`.
+3. `serve_forever()`, which is the part that blocks and keeps running. Your terminal will look frozen <img src="../static/phae_dizzy.png" width="22" alt="dizzy">. It is not, it is working. Stop it with `Ctrl+C`.
 
-## The gotcha
+## The gotcha <img src="../static/phae_surprised.png" width="28" alt="">
 
 `SimpleHTTPRequestHandler` serves whatever folder the script is **running from**, not the folder the script lives in. If you get a file listing instead of your page, or a 404, you are almost certainly in the wrong folder. Either `cd` into the right one before running, or look at the handler's `directory` argument.
 
@@ -61,6 +61,6 @@ Also: a file called `index.html` is served automatically when you visit the root
 2. Rename your page to something other than `index.html` and see what the root shows you instead.
 3. Stop it with `Ctrl+C`, then start it again on a different port and confirm the URL has to change too.
 
-## Stuck?
+## Stuck? <img src="../static/phae_plead.png" width="28" alt="">
 
 Ask puntero :3

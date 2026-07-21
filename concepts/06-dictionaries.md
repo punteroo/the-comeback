@@ -1,6 +1,6 @@
 # Dictionaries
 
-> "A list tells you the order of things. A dictionary tells you the name of things. I require the latter." - Polveon
+> <img src="../static/polveon_sigh.png" width="42" alt="Polveon"> "A list tells you the order of things. A dictionary tells you the name of things. I require the latter." - Polveon
 
 Back to [The Comeback](../README.md)
 
@@ -97,7 +97,7 @@ for name in expenses:
     print(name)                    # fuel, engine parts, food supplies
 ```
 
-Looping over a dictionary directly gives you the **keys**, not the values. Surprises people every time.
+Looping over a dictionary directly gives you the **keys**, not the values. Surprises people every time <img src="../static/phae_surprised.png" width="22" alt="surprised">.
 
 ```python
 for cost in expenses.values():
@@ -158,7 +158,7 @@ Modern Python keeps them in the order you inserted them. Do not lean on it too h
 **How do I sort one?**
 `sorted(expenses.items())` sorts by key. Sorting by value needs a bit more, look it up when you actually need it.
 
-**`KeyError` again?**
+**`KeyError` again?** <img src="../static/polveon_cry.png" width="22" alt="Polveon, distressed">
 Check your spelling, then check for a stray space in the key, then use `.get()`.
 
 ## Try this
@@ -168,6 +168,6 @@ Check your spelling, then check for a stray space in the key, then use `.get()`.
 3. Ask for a key that does not exist, read the error, then do it again with `.get()`.
 4. Total up a dictionary of numbers both ways, with `sum()` and with a loop.
 
-## Stuck?
+## Stuck? <img src="../static/phae_plead.png" width="28" alt="">
 
 Ask puntero :3
